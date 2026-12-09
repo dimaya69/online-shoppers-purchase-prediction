@@ -14,5 +14,3 @@ class MLP(nn.Module):
 
     def forward(self, x):
         return self.net(x)
-
-print(MLP(10)(torch.randn(32, 10)).shape)
